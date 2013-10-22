@@ -4,7 +4,7 @@ The CartoDB PostgreSQL extension is a module to load into each CartoDB user data
 
 No user other than the superuser should be allowed to change `statement_timeout` for the session (SET statement_timeout disallowed).
 
-User tables need to match certain structure criteria (See [[CartoDB-user-table]]) so the extension should provide a mean to enforce such structure everytime an attempt to change structure is encountered. 
+User tables need to match certain structure criteria (See https://github.com/CartoDB/cartodb/wiki/CartoDB-user-table) so the extension should provide a mean to enforce such structure everytime an attempt to change structure is encountered. 
 
 # Events
 
