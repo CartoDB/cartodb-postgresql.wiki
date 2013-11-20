@@ -18,7 +18,8 @@ The events we want some function to be called upon are:
 | DISABLE/DROP trigger       | oid of table, name of trigger         | cartodbfy or forbid         |     |
 | DROP table                 | oid of the table                      | flush cache and metadata    |  Y  |
 | CREATE table               | oid of the table                      | cartodby                    |  Y  |
-| GRANT/REVOKE               | oid of table                          | flush cache, upd metadata   |
+| GRANT                      | oid of table, privilege, role         | flush cache, upd metadata   |
+| REVOKE                     | oid of table, privilege, role         | flush cache, upd metadata   |
 
 
 * event available by installing https://bitbucket.org/malloclabs/pg_schema_triggers/overview 
