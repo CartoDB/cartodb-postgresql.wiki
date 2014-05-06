@@ -10,16 +10,16 @@ User tables need to match certain structure criteria (See https://github.com/Car
 
 The events we want some function to be called upon are:
 
-| event                      | arguments to handler function         | function duty               | OK* |
-|----------------------------|---------------------------------------|-----------------------------|-----|
-| SET variable               | name of variable                      | forbid changing some vars   |     |
-| RENAME table               | old and new name + oid of the table   | flush cache                 |     |
-| ADD/DROP/ALTER column      | oid of the table                      | flush cache, cartodbfy      |  Y  |
-| DISABLE/DROP trigger       | oid of table, name of trigger         | cartodbfy or forbid         |     |
-| DROP table                 | oid of the table                      | flush cache and metadata    |  Y  |
-| CREATE table               | oid of the table                      | cartodby                    |  Y  |
-| GRANT                      | oid of table, privilege, role         | flush cache, upd metadata   |
-| REVOKE                     | oid of table, privilege, role         | flush cache, upd metadata   |
+| event                  | arguments to handler function        | function duty                    | OK* |
+|------------------------|--------------------------------------|----------------------------------|-----|
+| SET variable           | name of variable                     | forbid changing some vars        |     |
+| RENAME table           | old and new name + oid of the table  | flush cache                      |     |
+| ADD/DROP/ALTER column  | oid of the table                     | flush cache, cartodbfy, upd meta |  Y  |
+| DISABLE/DROP trigger   | oid of table, name of trigger        | cartodbfy or forbid              |     |
+| DROP table             | oid of the table                     | flush cache and metadata         |  Y  |
+| CREATE table           | oid of the table                     | cartodby, upd metadata           |  Y  |
+| GRANT                  | oid of table, privilege, role        | flush cache, upd metadata        |
+| REVOKE                 | oid of table, privilege, role        | flush cache, upd metadata        |
 
 
 * event available by installing https://bitbucket.org/malloclabs/pg_schema_triggers/overview 
