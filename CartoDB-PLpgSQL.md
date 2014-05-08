@@ -31,6 +31,8 @@ CartoDB uses a number of custom [PLpgSQL](http://www.postgresql.org/docs/8.3/sta
 
 [CDB_UserTables](CDB_UserTables) - Get a list of all tables in your account
 
+[[CDB_SetUserQuotaInBytes]] - Set maximum user quota in bytes
+
 column names - now returned in JSON response
 
 column types - now returned in JSON response
