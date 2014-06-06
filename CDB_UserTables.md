@@ -1,4 +1,4 @@
-List all the tables in your account. Requires admin privileges 
+List the name of available tables (only the usable ones)
 
 #### Using the function
 
