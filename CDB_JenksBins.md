@@ -19,4 +19,5 @@ CDB_JenksBins(in_array, breaks, invert)
 
 * **in_array** numeric[]. A NUMERIC array of values.
 * **breaks** int. The number of categories you want to create
+* **iterations** OPTIONAL int. The number of iterations used for calculating breaks.
 * **invert** OPTIONAL boolean. Flips whether you receive top down breaks or bottom up breaks. Default is top down (so, <=). Bottom up would give you values that define the lower-end start of a bin (so >=).
