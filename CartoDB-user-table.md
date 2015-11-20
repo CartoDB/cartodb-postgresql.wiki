@@ -1,3 +1,5 @@
+**Deprecated. Please, check https://github.com/CartoDB/cartodb-postgresql/blob/master/doc/cartodbfy-requirements.rst instead.**
+
 A "cartodb" user table is a table with a well-known set of fields and a well-known set of triggers attached on. 
 
 The fields are:
